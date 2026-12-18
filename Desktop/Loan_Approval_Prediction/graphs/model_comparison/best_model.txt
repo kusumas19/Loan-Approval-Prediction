@@ -1,0 +1,4 @@
+BEST PERFORMING MODEL
+Algorithm: Ann
+Macro F1 Score: 0.8369
+Accuracy: 0.9755

@@ -1,0 +1,21 @@
+
+# Exclude only the original large dataset
+actions_taken_1-2-3_year_2024.csv
+
+# Exclude separate game project
+Zombie_Survival_RL/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Editor and system files
+.vscode/
+.DS_Store
